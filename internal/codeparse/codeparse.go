@@ -196,7 +196,7 @@ func (p *Parser) Parse(
 			packages.NeedName |
 			packages.NeedModule,
 		Fset:    fset,
-		Overlay: stubOverlay(bundleDir),
+		Overlay: nil,
 		Tests:   true,
 		Env:     env,
 	}
